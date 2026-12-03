@@ -3,7 +3,8 @@
 **Zenify** is a modern, midnight-navy and electric-blue Android music player transformed and maintained by **ZenyxSA**.
 
 - **Developer:** ZenyxSA ([@zenyxsa](https://github.com/zenyxsa)) · Instagram: [@latiosmv](https://instagram.com/latiosmv)
-- **Package ID:** `app.myspoti.stable`
+- **Target package ID:** `app.zenify.stable`
+- **Current published v2.4.1 APK:** Still uses `app.myspoti.stable`; the APK must be rebuilt from source before the new ID takes effect.
 - **Version:** `2.4.1` (`versionCode: 1175`)
 - **Min SDK:** Android 10 (API 29) · **Target SDK:** API 36
 
