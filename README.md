@@ -1,99 +1,82 @@
 # Zenify
 
-**Zenify** is a modern, midnight-navy and electric-blue Android music player transformed and maintained by **ZenyxSA**.
+<p align="center">
+  <strong>A music experience in midnight navy, electric blue, and icy cyan.</strong>
+  <br />
+  Discover, stream, and organise music through a flexible extension-based experience.
+</p>
 
-- **Developer:** ZenyxSA ([@zenyxsa](https://github.com/zenyxsa)) · Instagram: [@latiosmv](https://instagram.com/latiosmv)
-- **Target package ID:** `app.zenify.stable`
-- **Current published v2.4.1 APK:** Still uses `app.myspoti.stable`; the APK must be rebuilt from source before the new ID takes effect.
-- **Version:** `2.4.1` (`versionCode: 1175`)
-- **Min SDK:** Android 10 (API 29) · **Target SDK:** API 36
-
----
-
-## Features & Enhancements
-
-- **Clean Startup & Navigation:** Orpheon migration prompts and triggers completely removed.
-- **Zenify Identity:** Updated app name, launcher and splash icons, notifications, MediaSession, widget labels, and About page featuring a clickable `@zenyxsa` GitHub profile link.
-- **Midnight Navy & Electric Blue UI:** Immersive look enabled by default with blurred album-art backgrounds on Now Playing, a floating glassmorphic mini-player, rounded cards, and electric-blue / purple accents (`#060914`, `#0C1326`, `#3B82F6`, `#8B5CF6`).
-- **Performance & Battery:** Disabled unnecessary background GitHub release polling on startup while preserving `baseline.prof` AOT compilation, Glide image caching, and Media3/ExoPlayer playback.
+<p align="center">
+  <a href="https://github.com/zenyxsa/Zenify/releases"><strong>Download from GitHub</strong></a>
+  ·
+  <a href="https://github.com/zenyxsa/Zenify/issues">Report an issue</a>
+</p>
 
 ---
 
-## Feature direction & UI inspiration
+## About
 
-The following ideas are based on the music-player reference screenshots supplied for this project. They describe a **feature direction / implementation roadmap**, not a claim that every item is already available in the current v2.4.1 APK. Availability should be confirmed in the app before treating a roadmap item as shipped.
+**Zenify** is an Android music app project maintained by **ZenyxSA**. It brings supported music providers together through an extension-based system, with a clean interface and a distinct blue visual identity.
 
-### 1. Home and discovery
+Zenify is designed around choice: use the music sources and extensions you want, rather than being limited to a single provider.
 
-A personalised home screen can make music discovery and playback easier:
+## Highlights
 
-- **Content filters:** Switch between All, Music, Podcasts, and Audiobooks.
-- **Quick library shortcuts:** Show Liked Songs and frequently played or saved playlists as compact artwork cards.
-- **Playlist and album artwork:** Use a two-column card layout with readable titles and artwork.
-- **Upcoming releases:** Provide a discovery section for upcoming music and pre-save links when a supported source provides them.
-- **Persistent mini-player:** Keep the current track, artist, artwork, play/pause, and next-track controls accessible while browsing.
+- **Multiple music sources** — use supported extensions for services such as YouTube Music, Spotify, SoundCloud, Qobuz, and more. Availability depends on the installed extension.
+- **Extension-based architecture** — add or manage supported integrations without treating every provider as part of the core app.
+- **Music playback** — browse and play audio available through configured sources.
+- **Personal music library** — organise favourites and playlists where supported by the source and app version.
+- **Modern Android experience** — a focused interface designed for everyday listening.
+- **Zenify visual identity** — midnight navy, electric blue, and icy cyan.
 
-### 2. Liked Songs library
+> Provider access and features depend on the relevant extension, provider availability, and applicable service terms. Mention of a provider does not imply endorsement or official affiliation.
 
-A dedicated Liked Songs page can provide a focused view of saved tracks:
+## Screenshots
 
-- Display the playlist artwork, title, owner, and total song count.
-- Offer **Play** and **Shuffle** actions.
-- Provide quick access to supported download and library actions.
-- Show each track's artwork, title, artist, and available album information.
-- Make the like/favourite state easy to recognise and change.
+Screenshots will be added here as the interface is finalised.
 
-### 3. Display and language personalisation
+## Download
 
-A settings area inspired by the reference can expose visual and playback preferences:
+**GitHub is the official download location for Zenify.**
 
-- **Accent colour:** Offer selectable colour presets, such as green, blue, purple, pink, and orange.
-- **System font:** Allow users to choose between the app's typography and the device's system font.
-- **Liquid Glass:** Optional translucent, blurred surfaces that visually reflect the content behind them.
-- **AMOLED theme:** A true-black background option intended for OLED/AMOLED displays.
-- **Canvas:** Optional short looping visuals for supported tracks.
-- **Canvas on Wi-Fi only:** Prevent those visuals from loading over mobile data.
-- **Music videos:** An optional video experience where a compatible source supports it.
-- **Picture-in-picture:** A compact playback window, subject to Android support and the app's playback implementation.
-- **Player information:** Optional source/quality details and a configurable compact player capsule.
-- **DJ and shuffle/repeat preferences:** Keep optional discovery and playback behaviours configurable.
+- [Latest releases and APK downloads](https://github.com/zenyxsa/Zenify/releases)
+- [All project files](https://github.com/zenyxsa/Zenify)
 
-Each setting should be independently controllable, persist across app restarts, and explain its data, network, battery, or compatibility implications where relevant.
+Download the APK that matches your Android device's CPU architecture from the GitHub Releases page. Android may ask you to allow installation from your browser or file manager.
 
-### 4. Extensions and music sources
+## App information
 
-An extension catalogue could let users discover optional integrations without making every service part of the core app. The supplied reference shows examples named:
+| Item | Details |
+|---|---|
+| App name | Zenify |
+| Android package ID (target) | `app.zenify.stable` |
+| Minimum Android version | Android 10 (API 29) |
+| Developer | ZenyxSA |
+| Official downloads | GitHub Releases |
 
-- Melzo
-- Fresh Home
-- SoundCloud
-- Solid Source
-- Qobuz
-- DJ Mode
+**Package ID note:** Some previously published APK builds may still use the legacy `app.myspoti.stable` application ID. The target Zenify ID only applies once an APK has been rebuilt and published with that ID.
 
-These names are examples from the reference UI, **not a statement that Zenify currently ships or supports those extensions**. Any integration would need to be implemented and tested separately. Before adding an extension, document its provider, permissions, supported features, version, compatibility, and whether it requires an account or API access. Respect each provider's terms and available APIs; do not imply that a catalogue entry guarantees access to a streaming service.
+## Project identity and upstream credits
 
----
+Zenify has its own name, branding, and project direction. It also builds on upstream open-source work, including code originating from **Orpheon**. Upstream copyright notices, license terms, and required attributions must remain with the portions of the project they cover.
 
-## Download & Install
+Zenify does not claim authorship of upstream code. Original Zenify changes and contributions are maintained by the Zenify project.
 
-- **ARM64 (arm64-v8a — Recommended for modern 64-bit Android phones):** [Download Zenify-arm64-v8a.apk (v2.4.1)](https://github.com/zenyxsa/Zenify/releases/download/v2.4.1/Zenify-arm64-v8a.apk)
-- **ARMv7 (armeabi-v7a — 32-bit Android phones):** [Download Zenify.apk (v2.4.1)](https://github.com/zenyxsa/Zenify/releases/download/v2.4.1/Zenify.apk)
-- **Releases Page:** [Zenify v2.4.1 Release](https://github.com/zenyxsa/Zenify/releases/tag/v2.4.1)
+For complete legal terms, consult the license and third-party notices distributed with the relevant source and release. Do not remove or replace upstream license notices when redistributing covered code.
 
-Install on Android 10+:
+## Developer
 
-```bash
-adb install -r Zenify-arm64-v8a.apk
-```
+**ZenyxSA**
+
+- GitHub: [@zenyxsa](https://github.com/zenyxsa)
+- Instagram: [@latiosmv](https://instagram.com/latiosmv)
+
+## Disclaimer
+
+Zenify is an independent project and is not affiliated with, endorsed by, or officially connected to YouTube, Spotify, SoundCloud, Qobuz, or other music providers. Their names and trademarks belong to their respective owners. Use extensions and services in accordance with their terms.
 
 ---
 
-## Verification
-
-- **arm64-v8a (`Zenify-arm64-v8a.apk`):** Zipaligned & v3-signed (SHA-256: `91b81a0fc1cf5154b33afb660a552efe0b461a293177775c7bd5222e3d293705`).
-- **armeabi-v7a (`Zenify.apk`):** Zipaligned & v3-signed (SHA-256: `b4ae64df49493d925cc71e2411890e45144df7d24136fc8676314ca91a7f8a50`).
-
----
-
-Developed by **ZenyxSA** · [github.com/zenyxsa](https://github.com/zenyxsa)
+<p align="center">
+  Made with 💙 by <a href="https://github.com/zenyxsa">ZenyxSA</a>
+</p>
