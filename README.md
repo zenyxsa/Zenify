@@ -1,0 +1,37 @@
+# Zenify
+
+**Zenify** is a modern, midnight-navy & electric-blue Android music player transformed and maintained by **ZenyxSA**.
+
+- **Developer:** ZenyxSA ([@zenyxsa](https://github.com/zenyxsa))
+- **Package ID:** `app.myspoti.stable`
+- **Version:** `2.4.1` (`versionCode: 1175`)
+- **Min SDK:** Android 10 (API 29) · **Target SDK:** API 36
+
+---
+
+## Features & Enhancements
+
+- **Clean Startup & Navigation:** Orpheon migration prompts and triggers completely removed.
+- **Zenify Identity:** Updated app name, launcher & splash icons, notifications, MediaSession, widget labels, and About page featuring a clickable `@zenyxsa` GitHub profile link.
+- **Midnight Navy & Electric Blue UI:** Immersive look enabled by default with blurred album artwork backgrounds on Now Playing, floating glassmorphic mini-player, rounded cards, and electric-blue / purple accents (`#060914`, `#0C1326`, `#3B82F6`, `#8B5CF6`).
+- **Performance & Battery:** Disabled unnecessary background GitHub release polling on startup while preserving `baseline.prof` AOT compilation, Glide image caching, and Media3/ExoPlayer playback.
+
+---
+
+## Download & Install
+
+Download [`Zenify.apk`](./Zenify.apk) (or from the [Releases](https://github.com/zenyxsa/Zenify/releases) page) and install on Android 10+:
+
+```bash
+adb install -r Zenify.apk
+```
+
+---
+
+## Verification
+
+- **APK Alignment & Signature:** Zipaligned and v3-signed (`SHA-256: 6f53250a9c8cc587eefb1f431383ac02203f32530994be9fa3c78898c970f596`).
+
+---
+
+Developed by **ZenyxSA** · [github.com/zenyxsa](https://github.com/zenyxsa)
