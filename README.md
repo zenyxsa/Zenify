@@ -2,7 +2,7 @@
 
 **Zenify** is a modern, midnight-navy & electric-blue Android music player transformed and maintained by **ZenyxSA**.
 
-- **Developer:** ZenyxSA ([@zenyxsa](https://github.com/zenyxsa))
+- **Developer:** ZenyxSA ([@zenyxsa](https://github.com/zenyxsa)) · Instagram: [@latiosmv](https://instagram.com/latiosmv)
 - **Package ID:** `app.myspoti.stable`
 - **Version:** `2.4.1` (`versionCode: 1175`)
 - **Min SDK:** Android 10 (API 29) · **Target SDK:** API 36
@@ -34,8 +34,8 @@ adb install -r Zenify-arm64-v8a.apk
 
 ## Verification
 
-- **arm64-v8a (`Zenify-arm64-v8a.apk`):** Zipaligned & v3-signed (`SHA-256: 70cb0751d3ca9bdc4619b39003a2347c831e09523adec198e984855d0e15ed84`).
-- **armeabi-v7a (`Zenify.apk`):** Zipaligned & v3-signed (`SHA-256: 000c669600794cec63847e9691ec2afa34194a79062d78ce2ce77a17eadabb3d`).
+- **arm64-v8a (`Zenify-arm64-v8a.apk`):** Zipaligned & v3-signed (`SHA-256: 91b81a0fc1cf5154b33afb660a552efe0b461a293177775c7bd5222e3d293705`).
+- **armeabi-v7a (`Zenify.apk`):** Zipaligned & v3-signed (`SHA-256: b4ae64df49493d925cc71e2411890e45144df7d24136fc8676314ca91a7f8a50`).
 
 ---
 
