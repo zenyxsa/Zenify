@@ -20,20 +20,22 @@
 
 ## Download & Install
 
-- **Direct APK Download:** [Download Zenify.apk (v2.4.1)](https://github.com/zenyxsa/Zenify/releases/download/v2.4.1/Zenify.apk)
+- **ARM64 (arm64-v8a — Recommended for modern 64-bit Android phones):** [Download Zenify-arm64-v8a.apk (v2.4.1)](https://github.com/zenyxsa/Zenify/releases/download/v2.4.1/Zenify-arm64-v8a.apk)
+- **ARMv7 (armeabi-v7a — 32-bit Android phones):** [Download Zenify.apk (v2.4.1)](https://github.com/zenyxsa/Zenify/releases/download/v2.4.1/Zenify.apk)
 - **Releases Page:** [Zenify v2.4.1 Release](https://github.com/zenyxsa/Zenify/releases/tag/v2.4.1)
 
 Install on Android 10+:
 
 ```bash
-adb install -r Zenify.apk
+adb install -r Zenify-arm64-v8a.apk
 ```
 
 ---
 
 ## Verification
 
-- **APK Alignment & Signature:** Zipaligned and v3-signed (`SHA-256: 000c669600794cec63847e9691ec2afa34194a79062d78ce2ce77a17eadabb3d`).
+- **arm64-v8a (`Zenify-arm64-v8a.apk`):** Zipaligned & v3-signed (`SHA-256: 70cb0751d3ca9bdc4619b39003a2347c831e09523adec198e984855d0e15ed84`).
+- **armeabi-v7a (`Zenify.apk`):** Zipaligned & v3-signed (`SHA-256: 000c669600794cec63847e9691ec2afa34194a79062d78ce2ce77a17eadabb3d`).
 
 ---
 
