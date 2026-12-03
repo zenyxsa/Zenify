@@ -20,7 +20,10 @@
 
 ## Download & Install
 
-Download [`Zenify.apk`](./Zenify.apk) (or from the [Releases](https://github.com/zenyxsa/Zenify/releases) page) and install on Android 10+:
+- **Direct APK Download:** [Download Zenify.apk (v2.4.1)](https://github.com/zenyxsa/Zenify/releases/download/v2.4.1/Zenify.apk)
+- **Releases Page:** [Zenify v2.4.1 Release](https://github.com/zenyxsa/Zenify/releases/tag/v2.4.1)
+
+Install on Android 10+:
 
 ```bash
 adb install -r Zenify.apk
