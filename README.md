@@ -30,7 +30,7 @@ adb install -r Zenify.apk
 
 ## Verification
 
-- **APK Alignment & Signature:** Zipaligned and v3-signed (`SHA-256: 6f53250a9c8cc587eefb1f431383ac02203f32530994be9fa3c78898c970f596`).
+- **APK Alignment & Signature:** Zipaligned and v3-signed (`SHA-256: 000c669600794cec63847e9691ec2afa34194a79062d78ce2ce77a17eadabb3d`).
 
 ---
 
