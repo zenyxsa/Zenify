@@ -1,6 +1,10 @@
 # Zenify
 
 <p align="center">
+  <img src="assets/zenify-main.jpg" alt="Zenify — Your music, after midnight" width="600" />
+</p>
+
+<p align="center">
   <strong>A music experience in midnight navy, electric blue, and icy cyan.</strong>
   <br />
   Discover, stream, and organise music through a flexible extension-based experience.
@@ -33,7 +37,18 @@ Zenify is designed around choice: use the music sources and extensions you want,
 
 ## Screenshots
 
-Screenshots will be added here as the interface is finalised.
+<table>
+  <tr>
+    <th align="center">Classic Look</th>
+    <th align="center">Glass Look</th>
+    <th align="center">Extension Menu</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/classic-look.jpg" alt="Classic Look" width="250" /></td>
+    <td align="center"><img src="assets/glass-look.jpg" alt="Glass Look" width="250" /></td>
+    <td align="center"><img src="assets/extension-menu.jpg" alt="Extension Menu" width="250" /></td>
+  </tr>
+</table>
 
 ## Download
 
