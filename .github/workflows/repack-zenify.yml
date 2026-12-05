@@ -1,0 +1,71 @@
+name: Repack Zenify APKs (Standalone Package ID)
+
+on:
+  workflow_dispatch:
+    inputs:
+      new_package_id:
+        description: 'New Android applicationId'
+        required: true
+        default: 'com.zenyxsa.zenify'
+
+jobs:
+  repack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Install apktool
+        run: |
+          wget -q https://raw.githubusercontent.com/iBotPeaches/Apktool/master/scripts/linux/apktool -O /usr/local/bin/apktool
+          wget -q https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_2.11.1.jar -O /usr/local/bin/apktool.jar
+          sudo chmod +x /usr/local/bin/apktool
+
+      - name: Generate signing keystore
+        run: |
+          keytool -genkey -v -keystore release.keystore -alias zenify \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass zenify123 -keypass zenify123 \
+            -dname "CN=ZenyxSA, OU=Zenify, O=ZenyxSA, L=Unknown, ST=Unknown, C=US"
+
+      - name: Repack and sign APKs
+        env:
+          NEW_ID: ${{ github.event.inputs.new_package_id || 'com.zenyxsa.zenify' }}
+        run: |
+          BUILD_TOOLS=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          mkdir -p out
+
+          for APK in Zenify.apk Zenify-arm64-v8a.apk; do
+            echo "=== Processing $APK ==="
+            rm -rf unpacked rebuilt.apk aligned.apk
+            apktool d -f "$APK" -o unpacked
+
+            OLD_ID=$(grep -oP 'package="\K[^"]+' unpacked/AndroidManifest.xml)
+            echo "Detected package ID: $OLD_ID -> $NEW_ID"
+
+            # Update package ID, authorities, and custom permissions in AndroidManifest.xml
+            sed -i "s|package=\"${OLD_ID}\"|package=\"${NEW_ID}\"|g" unpacked/AndroidManifest.xml
+            sed -i "s|${OLD_ID}\.|${NEW_ID}.|g" unpacked/AndroidManifest.xml
+
+            apktool b unpacked -o rebuilt.apk
+            "$BUILD_TOOLS/zipalign" -f -p 4 rebuilt.apk aligned.apk
+            "$BUILD_TOOLS/apksigner" sign \
+              --ks release.keystore \
+              --ks-key-alias zenify \
+              --ks-pass pass:zenify123 \
+              --key-pass pass:zenify123 \
+              --out "out/${APK}" \
+              aligned.apk
+          done
+
+      - name: Upload repacked APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: zenify-standalone-apks
+          path: out/*.apk
