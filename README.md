@@ -64,6 +64,7 @@ Download the APK that matches your Android device's CPU architecture from the Gi
 | Item | Details |
 |---|---|
 | App name | Zenify |
+| Latest app version | **3.1** |
 | Android package ID | `com.zenyxsa.zenify` |
 | Minimum Android version | Android 10 (API 29) |
 | Developer | ZenyxSA |
