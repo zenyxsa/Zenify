@@ -64,12 +64,12 @@ Download the APK that matches your Android device's CPU architecture from the Gi
 | Item | Details |
 |---|---|
 | App name | Zenify |
-| Android package ID (target) | `app.zenify.stable` |
+| Android package ID | `com.zenyxsa.zenify` |
 | Minimum Android version | Android 10 (API 29) |
 | Developer | ZenyxSA |
 | Official downloads | GitHub Releases |
 
-**Package ID note:** Some previously published APK builds may still use the legacy `app.myspoti.stable` application ID. The target Zenify ID only applies once an APK has been rebuilt and published with that ID.
+**Standalone installation:** Zenify uses `com.zenyxsa.zenify`, so it can be installed alongside Orpheon without package conflicts. Older `v2.4.1` builds used `app.myspoti.stable`.
 
 ## Project identity and upstream credits
 
